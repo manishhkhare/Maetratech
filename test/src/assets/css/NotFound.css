@@ -1,0 +1,59 @@
+/* CONTAINER */
+.notfound-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f3f4f6;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 404 TEXT */
+.nf-code {
+  font-size: 80px;
+  font-weight: bold;
+  color: #3f51b5;
+}
+
+/* TITLE */
+.nf-title {
+  font-size: 26px;
+  margin-top: 10px;
+  color: #333;
+}
+
+/* TEXT */
+.nf-text {
+  margin-top: 8px;
+  color: #666;
+}
+
+/* BUTTON */
+.nf-btn {
+  margin-top: 20px;
+  padding: 10px 22px;
+  background: #3f51b5;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.nf-btn:hover {
+  background: #2c3ea8;
+  transform: translateY(-2px);
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .nf-code {
+    font-size: 60px;
+  }
+
+  .nf-title {
+    font-size: 20px;
+  }
+}

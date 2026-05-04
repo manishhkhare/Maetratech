@@ -1,0 +1,69 @@
+/* FULL PAGE */
+.goto-container {
+  height: 100vh;
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.goto-card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.4s ease;
+}
+
+/* TEXT */
+.goto-card h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.goto-card p {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.goto-card button {
+  background: #3F51B5;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.goto-card button:hover {
+  background: #3f51b5;
+  transform: translateY(-2px);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .goto-card {
+    padding: 25px;
+  }
+
+  .goto-card h1 {
+    font-size: 20px;
+  }
+}
